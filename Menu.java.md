@@ -26,6 +26,4 @@ Constructor
 		
 		this.pack();
 	}
-
-}
 ```
