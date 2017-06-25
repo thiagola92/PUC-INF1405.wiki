@@ -20,7 +20,7 @@ public String[] receiveMessage()
 ```
 Wait until the client say something, after receive the message it will separate into arguments.  
 The part of the string that separtes arguments is on [Language](https://github.com/thiagola92/PUC-INF1405/wiki/lANGUAGE.java).  
-Let's say that the separator is __|__.  
+Let's say that the separator is `|`.  
 One message like `Hi Marry|Would go out with me?|Right now?|No?|:(`.  
 It will be separate in 5 arguments:  
 **[0] -** Hi Larry  
