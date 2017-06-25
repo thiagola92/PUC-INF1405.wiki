@@ -1,7 +1,7 @@
 # ATTETION
 Exist two Class with this name:  
-[BoardPanel from client.window.](#client.window)  
-[BoardPanel from client.window.](#server.window)
+[BoardPanel from client.window.](#clientwindow)  
+[BoardPanel from client.window.](#serverwindow)
 ***
 ### client.window
 ***
