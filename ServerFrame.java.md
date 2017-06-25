@@ -1,7 +1,8 @@
 ```Java
 public ServerFrame()
 ```
-Create the window that show everything that is happen on the game.
+Create the window that show everything that is happen on the game.  
+Inside it put the [BoardPanel](https://github.com/thiagola92/PUC-INF1405/wiki/BoardPanel.java), [PlayersPanel](https://github.com/thiagola92/PUC-INF1405/wiki/PlayersPanel.java) and [LogPanel](https://github.com/thiagola92/PUC-INF1405/wiki/LogPanel.java)
 
 ```Java
 public void setPlayers(int size)
@@ -12,15 +13,15 @@ __size__ - Number of players playing.
 ```Java
 public void updateBoardInfo(ArrayList<String> boardInfo)
 ```
-Update the panel with the board information.
+Update the panel with the board information.  
 __boardInfo__ - Information about the board.
 
 ```Java
 public void updatePlayersInfo(ArrayList<String> playerInfo, int i)
 ```
-Update the panel with the players information.
-__playerInfo__ - Information about this player.
-__i__ - Index of the player, number going from 0 to NUMBER OF PLAYERS.
+Update the panel with the players information.  
+__playerInfo__ - Information about this player.  
+__i__ - Index of the player, number going from 0 to NUMBER OF PLAYERS.  
 
 ```Java
 public void updateLogInfo(ArrayList<String> logInfo)
