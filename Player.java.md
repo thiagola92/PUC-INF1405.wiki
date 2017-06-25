@@ -5,6 +5,9 @@ Create the Player that interact with the Board and the client.
 __board__ - The Board which the Player will be interacting when needed.  
 __connection__ - The client each the Player will listen and send message.
 
+***
+### get
+
 ```Java
 public String getName()
 ```
