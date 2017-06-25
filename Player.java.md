@@ -57,3 +57,18 @@ Returns how much distance is gain from equipments.
 public int getDistance()
 ```
 Returns how much range is gain from equipments.
+
+```Java
+public ArrayList<String> getPlayerInfo(Player player, boolean secret)
+```
+Compile all information about the Player into one ArrayList<String> and returns it.
+__player__ - Player that wants the information.  
+This is usefull because each player see others different.  
+__secret__ - If true, it will hide some information that others players shouldn't have.  
+
+```Java
+public ArrayList<String> getLogInfo()
+```
+Returns the historic log of everything that the server received.
+
+### set
