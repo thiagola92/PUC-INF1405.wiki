@@ -1,7 +1,7 @@
 ```Java
 public BoardPanel()
 ```
-Creates the Label that will show the board information.
+Creates the JLabel that will show the board information.
 
 ```Java
 public void updateBoardInfo(ArrayList<String> boardInfo)
