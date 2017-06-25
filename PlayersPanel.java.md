@@ -1,7 +1,7 @@
 ```Java
 public PlayersPanel()
 ```
-Creates a Panel with GridBagLayout inside PlayersPanel and one Array os JLabels that sohw the players information.
+Creates a Panel with GridBagLayout inside PlayersPanel and one Array os JLabels that show the players information.
 
 ```Java
 public void setPlayers(int quantity)
