@@ -1,4 +1,3 @@
-# other
 Anything that is not from the server or client.  
 Normally things before the user decide if it will run as a client or server.
 
