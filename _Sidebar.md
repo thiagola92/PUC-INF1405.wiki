@@ -12,5 +12,6 @@ Packages
 * [server](https://github.com/thiagola92/PUC-INF1405/wiki/server)
   * [server.board](https://github.com/thiagola92/PUC-INF1405/wiki/server.board)
   * [server.card](https://github.com/thiagola92/PUC-INF1405/wiki/server.card)
+    * [server.card.interfaces](https://github.com/thiagola92/PUC-INF1405/wiki/interfaces.java)  
   * [server.player](https://github.com/thiagola92/PUC-INF1405/wiki/server.player)
   * [server.window](https://github.com/thiagola92/PUC-INF1405/wiki/server.window)
