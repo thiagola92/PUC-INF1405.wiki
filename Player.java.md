@@ -100,6 +100,9 @@ public void setState(State state)
 Set the State of the Player, States can limit what he can do.  
 __state__ - New State of the Player.  
 
+***
+### card interactions
+
 ```Java
 public void equipCard(Equipment equipment)
 ```
