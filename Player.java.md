@@ -72,3 +72,37 @@ public ArrayList<String> getLogInfo()
 Returns the historic log of everything that the server received.
 
 ### set
+
+```Java
+public void setResets(int resets)
+```
+Set the Player resets.  
+If the resets hit 0 or less, it will end the game.  
+__resets__ - Number of resets from the player.  
+
+```Java
+public void setHealth(int health)
+```
+Set the Player health.  
+Health can't be less than 0.  
+When health get to 0, it will decrease resets and set the state of the Player to State.DEAD.  
+__health__ - New health from the player.  
+
+```Java
+public void setTeam(Color team)
+```
+Set the Player team, each team is a color.  
+__team__ - Team color.  
+
+```Java
+public void setState(State state)
+```
+Set the State of the Player, States can limit what he can do.  
+__state__ - New State of the Player.  
+
+```Java
+public void equipCard(Equipment equipment)
+```
+If the Player have the card in the hand, remove it and put on the Equipments.  
+__equipment__ - The Equipment that will be add to the Player.  
+
