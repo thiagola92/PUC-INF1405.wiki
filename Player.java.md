@@ -186,3 +186,4 @@ Translate the command for one action.
 public void sendMessage(String message)
 ```
 Send one message to the Client.  
+__message__ - Message pass to Client.
