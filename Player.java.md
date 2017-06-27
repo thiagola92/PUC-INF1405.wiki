@@ -159,3 +159,8 @@ __weapon__ - Weapon used in the attack.
 ```Java
 public void blockPlayer(Player player, Weapon weapon)
 ```
+Tell the Player that he is being attacked, tell who is attacking and how much damage will do.  
+Ask if want to use some card to block.  
+After the Player answer, check if this card is one from the cards that can block and is on the Player hand.  
+Discard the card.  
+__player__
