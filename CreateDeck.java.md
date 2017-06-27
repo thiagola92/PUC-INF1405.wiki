@@ -17,3 +17,10 @@ __attacks__ - How many attacks more the Player can give in one turn.
 __distance__ - How much will increase the distance from others Players Weapons.  
 __range__ - How much will increase the range from yours Weapons.  
 __function__ - What the card will do when used.  
+
+```Java
+private void weapon(int quantity, String name, int damage,
+        int range, FunctionWeapon function)
+```
+Create a Weapon and put it on Deck.  
+Repeat this X times.  
