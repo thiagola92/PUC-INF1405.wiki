@@ -5,7 +5,8 @@ Call all methods that help create Cards and put on Deck.
 __deck__ - Deck that will receive the Cards.  
 
 ```Java
-private void equipment(int quantity, String name, int damage, int attacks, int distance, int range, FunctionEquipment function)
+private void equipment(int quantity, String name, int damage, int attacks, int distance, int range,
+                       FunctionEquipment function)
 ```
 Create an Equipment and put it on Deck.  
 Repeat this X times.  
