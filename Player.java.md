@@ -163,4 +163,26 @@ Tell the Player that he is being attacked, tell who is attacking and how much da
 Ask if want to use some card to block.  
 After the Player answer, check if this card is one from the cards that can block and is on the Player hand.  
 Discard the card.  
-__player__
+__player__ - The Player that is attacking, so you can get information about who and damage bonus.  
+__weapon__ - The Weapon used in the attack, so you can know the damage from the weapon.  
+
+***
+### techincal
+
+```Java
+public void updatePlayer(ArrayList<String> publicInfo)
+```
+Update the informations that the Player have about the game.  
+Convert the information from one Array to one String and send to the Client.  
+__publicInfo__ - All information that the Client needs to know.  
+
+```Java
+public void command()
+```
+Wait for the Client to send one command.  
+Translate the command for one action.  
+
+```Java
+public void sendMessage(String message)
+```
+Send one message to the Client.  
