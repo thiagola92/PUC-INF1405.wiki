@@ -71,6 +71,7 @@ public ArrayList<String> getLogInfo()
 ```
 Returns the historic log of everything that the server received.
 
+***
 ### set
 
 ```Java
@@ -109,3 +110,52 @@ public void equipCard(Equipment equipment)
 If the Player have the card in the hand, remove it and put on the Equipments.  
 __equipment__ - The Equipment that will be add to the Player.  
 
+```Java
+public void receiveCards(Card[] card)
+```
+Add cards to the player hand.  
+__card__ - Array of cards to be add to player hand.  
+
+```Java
+public void receiveCards(Card card)
+```
+Add one card to the player hand.
+__card__ - Card to be add to player hand.
+
+```Java
+public void discardCard(Card card)
+```
+Search in the hand and equipments the card to be discard.  
+Notice that it doesn't use the name to find the card, use card itself.  
+__card__ - Card to be discarded.  
+
+```Java
+public void useCard(String cardName)
+```
+Search the Player hand for the card with the name X and use it.  
+Notice that this method doeosn't discard the card, because some cards can be equipments and they doesn't go to the discard.  
+__cardName__ - Name of the card to be search.  
+
+```Java
+private void limitCards()
+```
+While the card one the Player hand is bigger than X, it will stay in this loop asking for the player to discard a card.  
+
+***
+### player interactions
+
+```Java
+public void attackPlayer(Weapon weapon)
+```
+Attack another Player using one Weapon.  
+Check if you can still attack this turn, if you can't the method ends.  
+Make a list of Players alive, so you can't attack dead Players.  
+Remove from this list every player that you don't have range to attack.  
+Search the Player that you chosed and call, call `blockPlayer()` method from the target.  
+Discard the Weapon.  
+Increase resets if the target is dead after this attack.  
+__weapon__ - Weapon used in the attack.  
+
+```Java
+public void blockPlayer(Player player, Weapon weapon)
+```
